@@ -1,0 +1,16 @@
+[
+  {
+    "date": "2026-06-24 23:46",
+    "from_curr": "USD",
+    "to_curr": "EUR",
+    "amount": 100.0,
+    "result": "92.00"
+  },
+  {
+    "date": "2026-06-24 23:50",
+    "from_curr": "USD",
+    "to_curr": "EUR",
+    "amount": 10.0,
+    "result": "9.20"
+  }
+]
